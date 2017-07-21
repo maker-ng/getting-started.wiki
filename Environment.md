@@ -26,10 +26,10 @@ cd existing_folder
 git clone git@gitlab.com:USERNAME/PROJECTNAME.git
 ```
 说明：
-（1）请将上面的USERNAME和PROJECTNAME替换成用户名和项目的名称
+（1）请将上面的USERNAME和PROJECTNAME替换成用户名和项目的名称    
 （2）existing_folder指的是项目在本地的路径（根路径）
 
-> git@gitlab.com:ftl-group/ftl-oms.git
+> git@gitlab.com:ftl-group/ftl-oms.git    
 > git@gitlab.com:ftl-group/ftl-oms-admin.git
  
 ### [Git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
