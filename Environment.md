@@ -18,7 +18,11 @@
 ## Gitlab 代码托管
 ### 账号注册
 1. 注册并激活账号
-2. [设置SSH](https://gitlab.com/help/ssh/README)
+2. [设置SSH](https://gitlab.com/help/ssh/README)    
+```
+ssh-keygen -t rsa -C "your.email@example.com" -b 4096
+xclip -sel clip < ~/.ssh/id_rsa.pub
+```
 3. 提供自己的用户名（邮箱）给管理员加入项目
 4. 导入项目
 ```
