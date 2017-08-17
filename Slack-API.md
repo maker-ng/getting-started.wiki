@@ -3,7 +3,7 @@ slack-webhook
 
 Slack WebHook Integration for Java
 # FTL-OMS System
-Using com.ftl.oms.service.io.SlackService.java
+Using __com.ftl.oms.service.io.SlackService.java__     
 There are three methods, __sendMessage()__ with __"message"__, __"username, message" and a default __channel__ or __"channel, username, message"__.    
 
 Most time you will use second method by passing any name and message and define you channel(created in slack app) 
