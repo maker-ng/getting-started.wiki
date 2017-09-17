@@ -1,3 +1,4 @@
+# Mac
 ## Mac Software CheckList
 - [ ] [Slack](https://slack.com/)
 - [ ] [HomeBrew](https://brew.sh/)
